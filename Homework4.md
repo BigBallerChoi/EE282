@@ -1,7 +1,7 @@
-Joshua Choi
-12/4/2026
-Eco Evo 282
-Dr. Emerson
+Joshua Choi  
+12/4/2026  
+Eco Evo 282  
+Dr. Emerson  
 
 # Homework 4 - Pipelines, Plotting, and Genome Assembly
 
@@ -168,7 +168,9 @@ cut -f1 scaffold.txt > scaffold_column.txt
 plotCDF scaffold_column.txt CDF_scaffold.png
 ```
 
-I utilized compleasm too cacluate scores for both of my assembly and FlyBase's assembly and compared them.
+I utilized compleasm to calculate scores for both of my assembly and FlyBase's assembly and compared them. Another important thing to note is how outside of the script, I downloaded compleasm to my ee282 environment to ensure that compleasm would run smoothly.
+
+
 ```
 # Download the Fly Lineage Database
 compleasm download diptera_odb10
