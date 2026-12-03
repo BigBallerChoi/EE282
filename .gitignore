@@ -666,3 +666,10 @@ code/bin/*
 !data/processed/README.md
 !data/raw/README.md
 !data/README.md
+*.fasta.gz
+*.fa
+*.gfa
+*.bin
+*.bed
+mb_downloads/
+code/scripts/genome_assembly/hifiasm/
