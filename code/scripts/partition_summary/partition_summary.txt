@@ -1,0 +1,14 @@
+Filters for all sequences ≤ 100kb
+6178042 bases (662593 N's 5515449 real 5515449 upper 0 lower) in 1863 sequences in 1 files
+Total size: mean 3316.2 sd 7116.2 min 544 (211000022279089) max 88768 (Unmapped_Scaffold_8_D1580_D1567) median 1567
+N count: mean 355.7 sd 1700.6
+U count: mean 2960.5 sd 6351.5
+L count: mean 0.0 sd 0.0
+%0.00 masked total, %0.00 masked real
+Filters for all sequences > 100kb
+137547960 bases (490385 N's 137057575 real 137057575 upper 0 lower) in 7 sequences in 1 files
+Total size: mean 19649708.6 sd 12099037.5 min 1348131 (4) max 32079331 (3R) median 23542271
+N count: mean 70055.0 sd 92459.2
+U count: mean 19579653.6 sd 12138278.9
+L count: mean 0.0 sd 0.0
+%0.00 masked total, %0.00 masked real
