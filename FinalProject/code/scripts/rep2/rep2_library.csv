@@ -1,0 +1,5 @@
+fastqs,sample,library_type
+/dfs10/bio/joshuc23/data/combinded/rep2/gex/outs/fastq,SRR30661965_GEX2,Gene Expression
+/dfs10/bio/joshuc23/data/combinded/rep2/atac/outs/fastq,SRR30661954_ATAC2,Chromatin Accessibility
+/dfs10/bio/joshuc23/data/combinded/rep2/atac/outs/fastq,SRR30661955_ATAC2,Chromatin Accessibility
+/dfs10/bio/joshuc23/data/combinded/rep2/atac/outs/fastq,SRR30661956_ATAC2,Chromatin Accessibility

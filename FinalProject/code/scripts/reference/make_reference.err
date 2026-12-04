@@ -1,0 +1,18 @@
+[bwa_index] Pack FASTA... 0.80 sec
+[bwa_index] Construct BWT for the packed sequence...
+[BWTIncCreate] textLength=262245294, availableWord=30452444
+[BWTIncConstructFromPacked] 10 iterations done. 50232718 characters processed.
+[BWTIncConstructFromPacked] 20 iterations done. 92800910 characters processed.
+[BWTIncConstructFromPacked] 30 iterations done. 130631598 characters processed.
+[BWTIncConstructFromPacked] 40 iterations done. 164251598 characters processed.
+[BWTIncConstructFromPacked] 50 iterations done. 194129118 characters processed.
+[BWTIncConstructFromPacked] 60 iterations done. 220680286 characters processed.
+[BWTIncConstructFromPacked] 70 iterations done. 244275006 characters processed.
+[bwt_gen] Finished constructing BWT in 79 iterations.
+[bwa_index] 56.03 seconds elapse.
+[bwa_index] Update BWT... 0.74 sec
+[bwa_index] Pack forward-only FASTA... 0.47 sec
+[bwa_index] Construct SA from BWT and Occ... 25.34 sec
+[main] Version: 0.7.17-r1188
+[main] CMD: bwa index /dfs10/bio/joshuc23/data/combinded/reference/w1118/fasta/genome.fa
+[main] Real time: 84.611 sec; CPU: 83.389 sec
