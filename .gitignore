@@ -1,0 +1,14 @@
+*.fasta.gz
+*.fasta
+*.fa
+*.fna
+*.gfa
+*.bin
+*.bam
+*.sam
+*.fastq.gz
+*.fq.gz
+*.bed
+*.gtf
+*.gff*
+mb_downloads/
