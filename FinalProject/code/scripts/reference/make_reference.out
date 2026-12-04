@@ -1,0 +1,57 @@
+Oct 21 10:36:03 ..... started STAR run
+Oct 21 10:36:03 ... starting to generate Genome files
+Oct 21 10:36:07 ... starting to sort Suffix Array. This may take a long time...
+Oct 21 10:36:08 ... sorting Suffix Array chunks and saving them to disk...
+Oct 21 10:38:45 ... loading chunks from disk, packing SA...
+Oct 21 10:38:50 ... finished generating suffix array
+Oct 21 10:38:50 ... generating Suffix Array index
+Oct 21 10:39:01 ... completed Suffix Array index
+Oct 21 10:39:01 ..... processing annotations GTF
+Oct 21 10:39:05 ..... inserting junctions into the genome indices
+Oct 21 10:40:02 ... writing Genome to disk ...
+Oct 21 10:40:02 ... writing Suffix Array to disk ...
+Oct 21 10:40:04 ... writing SAindex to disk
+Oct 21 10:40:04 ..... finished successfully
+>>> Creating reference for w1118 <<<
+
+Creating new reference folder at /dfs10/bio/joshuc23/data/combinded/reference/w1118
+...done
+
+Writing genome FASTA file into reference folder...
+...done
+
+Indexing genome FASTA file...
+...done
+
+Writing genes GTF file into reference folder...
+...done
+
+Generating STAR genome index (may take over 8 core hours for a 3Gb genome)...
+...done.
+
+Writing genome metadata JSON file into reference folder...
+Computing hash of genome FASTA file...
+...done
+
+Computing hash of genes GTF file...
+...done
+
+...done
+
+Generating bwa index (may take over an hour for a 3Gb genome)...
+done
+
+Writing TSS and transcripts bed file...
+...done
+
+Writing genome metadata JSON file into reference folder...
+Computing hash of genome FASTA file...
+...done
+
+Computing hash of genes GTF file...
+...done
+
+...done
+
+>>> Reference successfully created at w1118 <<<
+

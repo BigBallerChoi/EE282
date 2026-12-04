@@ -1,0 +1,111 @@
+STAR version=                 2.7.2a
+STAR compilation time,server,dir=__REDACTED__
+##### Command Line:
+STAR --runMode genomeGenerate --genomeDir /dfs10/bio/joshuc23/data/combinded/reference/w1118/star --runThreadN 1 --genomeFastaFiles /dfs10/bio/joshuc23/data/combinded/reference/w1118/fasta/genome.fa --sjdbGTFfile /dfs10/bio/joshuc23/data/combinded/reference/w1118/genes/genes.gtf --limitGenomeGenerateRAM 17179869184 --genomeSAsparseD 1 --genomeSAindexNbases 12 --genomeChrBinNbits 18
+##### Initial USER parameters from Command Line:
+###### All USER parameters from Command Line:
+runMode                       genomeGenerate     ~RE-DEFINED
+genomeDir                     /dfs10/bio/joshuc23/data/combinded/reference/w1118/star     ~RE-DEFINED
+runThreadN                    1     ~RE-DEFINED
+genomeFastaFiles              /dfs10/bio/joshuc23/data/combinded/reference/w1118/fasta/genome.fa        ~RE-DEFINED
+sjdbGTFfile                   /dfs10/bio/joshuc23/data/combinded/reference/w1118/genes/genes.gtf     ~RE-DEFINED
+limitGenomeGenerateRAM        17179869184     ~RE-DEFINED
+genomeSAsparseD               1     ~RE-DEFINED
+genomeSAindexNbases           12     ~RE-DEFINED
+genomeChrBinNbits             18     ~RE-DEFINED
+##### Finished reading parameters from all sources
+
+##### Final user re-defined parameters-----------------:
+runMode                           genomeGenerate
+runThreadN                        1
+genomeDir                         /dfs10/bio/joshuc23/data/combinded/reference/w1118/star
+genomeFastaFiles                  /dfs10/bio/joshuc23/data/combinded/reference/w1118/fasta/genome.fa   
+genomeSAindexNbases               12
+genomeChrBinNbits                 18
+genomeSAsparseD                   1
+limitGenomeGenerateRAM            17179869184
+sjdbGTFfile                       /dfs10/bio/joshuc23/data/combinded/reference/w1118/genes/genes.gtf
+
+-------------------------------
+##### Final effective command line:
+STAR   --runMode genomeGenerate   --runThreadN 1   --genomeDir /dfs10/bio/joshuc23/data/combinded/reference/w1118/star   --genomeFastaFiles /dfs10/bio/joshuc23/data/combinded/reference/w1118/fasta/genome.fa      --genomeSAindexNbases 12   --genomeChrBinNbits 18   --genomeSAsparseD 1   --limitGenomeGenerateRAM 17179869184   --sjdbGTFfile /dfs10/bio/joshuc23/data/combinded/reference/w1118/genes/genes.gtf
+----------------------------------------
+
+Finished loading and checking parameters
+Oct 21 10:36:03 ... starting to generate Genome files
+/dfs10/bio/joshuc23/data/combinded/reference/w1118/fasta/genome.fa : chr # 0  "2L" chrStart: 0
+/dfs10/bio/joshuc23/data/combinded/reference/w1118/fasta/genome.fa : chr # 1  "2R" chrStart: 23330816
+/dfs10/bio/joshuc23/data/combinded/reference/w1118/fasta/genome.fa : chr # 2  "3L" chrStart: 47972352
+/dfs10/bio/joshuc23/data/combinded/reference/w1118/fasta/genome.fa : chr # 3  "3R" chrStart: 75235328
+/dfs10/bio/joshuc23/data/combinded/reference/w1118/fasta/genome.fa : chr # 4  "4" chrStart: 106692608
+/dfs10/bio/joshuc23/data/combinded/reference/w1118/fasta/genome.fa : chr # 5  "X" chrStart: 108265472
+/dfs10/bio/joshuc23/data/combinded/reference/w1118/fasta/genome.fa : chr # 6  "Y" chrStart: 131072000
+Estimated genome size=333120576   132120576   201000000
+GstrandBit=32
+Number of SA indices: 262191894
+Oct 21 10:36:07 ... starting to sort Suffix Array. This may take a long time...
+Number of chunks: 1;   chunks size limit: 10149364816 bytes
+Oct 21 10:36:08 ... sorting Suffix Array chunks and saving them to disk...
+Writing 2097535152 bytes into /dfs10/bio/joshuc23/data/combinded/reference/w1118/star/SA_0 ; empty space on disk = 613870068563968 bytes ... done
+Oct 21 10:38:45 ... loading chunks from disk, packing SA...
+Oct 21 10:38:50 ... finished generating suffix array
+Oct 21 10:38:50 ... generating Suffix Array index
+Oct 21 10:39:01 ... completed Suffix Array index
+Oct 21 10:39:01 ..... processing annotations GTF
+WARNING: while processing pGe.sjdbGTFfile=/dfs10/bio/joshuc23/data/combinded/reference/w1118/genes/genes.gtf: overlapping or touching exons:
+2L	20685785	20686891
+2L	20686892	20688162
+WARNING: while processing pGe.sjdbGTFfile=/dfs10/bio/joshuc23/data/combinded/reference/w1118/genes/genes.gtf: overlapping or touching exons:
+2R	23465644	23465839
+2R	23465840	23466245
+WARNING: while processing pGe.sjdbGTFfile=/dfs10/bio/joshuc23/data/combinded/reference/w1118/genes/genes.gtf: overlapping or touching exons:
+3R	9609110	9609244
+3R	9609245	9609486
+WARNING: while processing pGe.sjdbGTFfile=/dfs10/bio/joshuc23/data/combinded/reference/w1118/genes/genes.gtf: overlapping or touching exons:
+3R	9608911	9609244
+3R	9609245	9609486
+WARNING: while processing pGe.sjdbGTFfile=/dfs10/bio/joshuc23/data/combinded/reference/w1118/genes/genes.gtf: overlapping or touching exons:
+4	318964	319551
+4	319552	322776
+WARNING: while processing pGe.sjdbGTFfile=/dfs10/bio/joshuc23/data/combinded/reference/w1118/genes/genes.gtf: overlapping or touching exons:
+X	1012067	1012152
+X	1012153	1012574
+WARNING: while processing pGe.sjdbGTFfile=/dfs10/bio/joshuc23/data/combinded/reference/w1118/genes/genes.gtf: overlapping or touching exons:
+X	1012067	1012152
+X	1012153	1012574
+WARNING: while processing pGe.sjdbGTFfile=/dfs10/bio/joshuc23/data/combinded/reference/w1118/genes/genes.gtf: overlapping or touching exons:
+X	1012067	1012152
+X	1012153	1012574
+WARNING: while processing pGe.sjdbGTFfile=/dfs10/bio/joshuc23/data/combinded/reference/w1118/genes/genes.gtf: overlapping or touching exons:
+X	1012067	1012152
+X	1012153	1012574
+WARNING: while processing pGe.sjdbGTFfile=/dfs10/bio/joshuc23/data/combinded/reference/w1118/genes/genes.gtf: overlapping or touching exons:
+X	15967517	15969924
+X	15969925	15983574
+Processing pGe.sjdbGTFfile=/dfs10/bio/joshuc23/data/combinded/reference/w1118/genes/genes.gtf, found:
+		30215 transcripts
+		179181 exons (non-collapsed)
+		57431 collapsed junctions
+Oct 21 10:39:05 ..... finished GTF processing
+Oct 21 10:39:05   Loaded database junctions from the GTF file: /dfs10/bio/joshuc23/data/combinded/reference/w1118/genes/genes.gtf: 57431 total junctions
+
+Oct 21 10:39:05   Finished preparing junctions
+Oct 21 10:39:05 ..... inserting junctions into the genome indices
+Oct 21 10:39:50   Finished SA search: number of new junctions=57431, old junctions=0
+Oct 21 10:39:56   Finished sorting SA indicesL nInd=22972358
+Genome size with junctions=143664207  132120576   11543631
+GstrandBit1=32   GstrandBit=32
+Oct 21 10:40:00   Finished inserting junction indices
+Oct 21 10:40:02   Finished SAi
+Oct 21 10:40:02 ..... finished inserting junctions into genome
+Oct 21 10:40:02 ... writing Genome to disk ...
+Writing 143664207 bytes into /dfs10/bio/joshuc23/data/combinded/reference/w1118/star/Genome ; empty space on disk = 613870061223936 bytes ... done
+SA size in bytes: 1176302543
+Oct 21 10:40:02 ... writing Suffix Array to disk ...
+Writing 1176302543 bytes into /dfs10/bio/joshuc23/data/combinded/reference/w1118/star/SA ; empty space on disk = 613870061223936 bytes ... done
+Oct 21 10:40:04 ... writing SAindex to disk
+Writing 8 bytes into /dfs10/bio/joshuc23/data/combinded/reference/w1118/star/SAindex ; empty space on disk = 613870061223936 bytes ... done
+Writing 104 bytes into /dfs10/bio/joshuc23/data/combinded/reference/w1118/star/SAindex ; empty space on disk = 613870061223936 bytes ... done
+Writing 97867091 bytes into /dfs10/bio/joshuc23/data/combinded/reference/w1118/star/SAindex ; empty space on disk = 613870061223936 bytes ... done
+Oct 21 10:40:04 ..... finished successfully
+DONE: Genome generation, EXITING
