@@ -61,11 +61,10 @@ plotCDF scaffold_column.txt CDF_scaffold.png
 #plotCDF contig_column.txt CDF_contig.png
 
 # Download the Fly Lineage Database
-compleasm download diptera_odb10
+compleasm download -L ./mb_downloads diptera_odb10
 
 # Calculate scores of the Hifi Assembly
-compleasm run -a ISO_Hifi.asm.bp.p_ctg.fa -o compleasm_hifiasm -l diptera_odb10 -t 32
+compleasm run -a ISO_Hifi.asm.bp.p_ctg.fa -o compleasm_hifiasm -l diptera_odb10 -L ./mb_downloads -t 32
 
 # Calculate scores of the FlyBase Assembly
-compleasm run -a dmel-all-chromosome-r6.66.fa -o compleasm_flybase -l diptera_odb10 -t 32
-
+compleasm run -a dmel-all-chromosome-r6.66.fa -o compleasm_flybase -l diptera_odb10 -L ./mb_downloads -t 32
