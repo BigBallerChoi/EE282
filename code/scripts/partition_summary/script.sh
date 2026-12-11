@@ -37,7 +37,7 @@ bioawk -c fastx 'length($seq) <= 100000 { print length($seq), gc($seq) } ' dmel-
 bioawk -c fastx 'length($seq) <= 100000 { print length($seq) } ' dmel-all-chromosome-r6.66.fasta.gz \
 | sort -k1,1rn 2> /dev/null \
 | awk ' { cs += $1; print $1 "\t" cs } ' \
->> add_seqLength_less100kb.txt
+> add_seqLength_less100kb.txt
 
 cut -f1 add_seqLength_less100kb.txt > add_seqLength_less100kb_column.txt
 
@@ -57,8 +57,19 @@ bioawk -c fastx 'length($seq) > 100000 { print length($seq), gc($seq) } ' dmel-a
 bioawk -c fastx 'length($seq) > 100000 { print length($seq) } ' dmel-all-chromosome-r6.66.fasta.gz \
 | sort -k1,1rn 2> /dev/null \
 | awk ' { cs += $1; print $1 "\t" cs } ' \
->> add_seqLength_more100kb.txt
+> add_seqLength_more100kb.txt
 
 cut -f1 add_seqLength_more100kb.txt > add_seqLength_more100kb_column.txt
 
 plotCDF add_seqLength_more100kb_column.txt CDF_more100kb.png
+
+### New CDF Plot Revision
+# For all sequences
+bioawk -c fastx ' { print length($seq) } ' dmel-all-chromosome-r6.66.fasta.gz \
+| sort -k1,1rn 2> /dev/null \
+| awk ' { cs += $1; print $1 "\t" cs } ' \
+> add_seqLength_all_kb.txt
+
+cut -f1 add_seqLength_all_kb.txt > add_seqLength_all_kb_column.txt
+
+plotCDF add_seqLength_all_kb_column.txt CDF_all_100kb.png
