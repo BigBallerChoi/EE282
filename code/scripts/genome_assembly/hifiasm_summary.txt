@@ -1,0 +1,9 @@
+# compleasm version is: 0.2.10
+# The lineage dataset is: diptera_odb12 (Creation date: 2026-06-16, number of genomes: 76, number of BUSCOs: 5067)
+## lineage: diptera_odb12
+S:99.49%, 5040
+D:0.36%, 18
+F:0.16%, 8
+I:0.00%, 0
+M:0.00%, 0
+N:5066
