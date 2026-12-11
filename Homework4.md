@@ -78,14 +78,32 @@ cut -f1 add_seqLength_more100kb.txt > add_seqLength_more100kb_column.txt
 plotCDF add_seqLength_more100kb_column.txt CDF_more100kb.png
 ```
 
-The other 4 histograms were created within R using an R script as depicted below. One thing to note is that when using the R script, the directories must be changed based on the user's. I transfered the text files (with all the sequence lengths, gc%, and cumulative sequence lengths) generated within HPC to my computer locally using Cyberduck.
+I also changed the CDF plots so that instead of creating two based on their sequence length, I combined them into one
+```
+### New CDF Plot Revision
+# For all sequences
+bioawk -c fastx ' { print length($seq) } ' dmel-all-chromosome-r6.66.fasta.gz \
+| sort -k1,1rn 2> /dev/null \
+| awk ' { cs += $1; print $1 "\t" cs } ' \
+> add_seqLength_all_kb.txt
+
+cut -f1 add_seqLength_all_kb.txt > add_seqLength_all_kb_column.txt
+
+plotCDF add_seqLength_all_kb_column.txt CDF_all_100kb.png
+```
+
+The other 4 histograms were created within R using an R script as depicted below. One thing to note is that when using the R script, the directories must be changed based on the user's. I transfered the text files (with all the sequence lengths, gc%, and cumulative sequence lengths) generated within HPC to my computer locally using Cyberduck. I also fixed the length histograms so that it is now logged.
 ```
 ### Plots of the following for all sequences ≤ 100kb and all sequences > 100kb:
 library(ggplot2)
+library(scales)
 
 # Sequence length for all sequences ≤ 100kb
 LengthLess <- read.table("~/Desktop/ee282/Homework4/partition_summary/seqLength_less100kb.txt", header = FALSE, col.names = c("length"))
-a <- ggplot(data = LengthLess)
+LengthLess <- read.table("~/Desktop/ee282/seqLength_less100kb.txt", header = FALSE, col.names = c("length"))
+a <- ggplot(data = LengthLess) + scale_x_log10(
+  breaks = trans_breaks("log10", function(x) 10^x),
+  labels = comma)
 a + geom_histogram(mapping = aes(x = length), bins = 10)
 
 # Sequence GC% distribution for all sequences ≤ 100kb
@@ -95,7 +113,9 @@ b + geom_histogram(mapping = aes(x = gc), bins = 10)
 
 # Sequence length for all sequences > 100kb
 lengthMore <- read.table("~/Desktop/ee282/Homework4/partition_summary/seqLength_more100kb.txt", header = FALSE, col.names = c("length"))
-c <- ggplot(data = lengthMore)
+c <- ggplot(data = lengthMore) + scale_x_log10(
+  breaks = trans_breaks("log10", function(x) 10^x),
+  labels = comma)
 c + geom_histogram(mapping = aes(x = length), bins = 5)
 
 # Sequence GC% distribution for all sequences > 100kb
